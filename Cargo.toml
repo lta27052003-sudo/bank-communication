@@ -1,0 +1,26 @@
+[package]
+name = "bank-communication"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix = "0.13.5"
+actix-web = "4.11.0"
+openssl = "0.10.74"
+aes = "0.8"
+rsa = "0.9"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.21"
+sqlx = "0.8.6"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+bytes = "1"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+uuid = { version = "1", features = ["v4"] }
+iso8583 = "0.1.1"
+env_logger = "0.11"
+dotenvy = "0.15"
+config = "0.14"
+chrono = { version = "0.4", features = ["serde"] }
